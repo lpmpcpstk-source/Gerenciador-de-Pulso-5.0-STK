@@ -1,0 +1,1 @@
+# Gerenciador-de-Pulso-5.0-STK
